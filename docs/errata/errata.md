@@ -1,9 +1,10 @@
-**Errata** (9 items)
+**Errata** (10 items)
 
 If you find any mistakes, then please [raise an issue in this repository](https://github.com/markjprice/web-dev-net10/issues) or email me at markjprice (at) gmail.com.
 
 > **Warning!** Avoid copying and pasting links that break over multiple lines and include hyphens or dashes because your PDF reader might remove a hyphen thinking that it being helpful but break the link! Just click on the links and they will work. Or carefully check that your PDF reader has not removed a hyphen after pasting into your web browser address bar. [See an example of this issue here](https://github.com/markjprice/cs13net9/issues/77).
 
+- [Page 20 - Defining project properties to reuse version numbers](#page-20---defining-project-properties-to-reuse-version-numbers)
 - [Page 23 - Configuring CPM for this book’s projects](#page-23---configuring-cpm-for-this-books-projects)
 - [Page 224 - Enabling role management and creating a role programmatically](#page-224---enabling-role-management-and-creating-a-role-programmatically)
 - [Page 295 - Testing page navigation and title verification](#page-295---testing-page-navigation-and-title-verification)
@@ -14,6 +15,11 @@ If you find any mistakes, then please [raise an issue in this repository](https:
 - [Page 550 - Versioning OData controllers](#page-550---versioning-odata-controllers)
 - [Page 639 - Configuring the French variant home page](#page-639---configuring-the-french-variant-home-page)
 
+# Page 20 - Defining project properties to reuse version numbers
+
+> Thanks to an anonymous reader who emailed Packt.
+
+I wrote, "For example, in your `Directory.Packages.props` file, at the top of the file, within a `<ProjectGroup>` tag," but the tag name is wrong. It should be `<PropertyGroup>`.
 
 # Page 23 - Configuring CPM for this book’s projects
 
